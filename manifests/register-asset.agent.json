@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "id": "agentos.agents.register-asset",
+  "type": "agent",
+  "name": "register-asset",
+  "version": "0.1.0",
+  "status": "IDEA",
+  "description": "Registra un activo en el catálogo con validación y control de inmutabilidad.",
+  "author": "AgentOS",
+  "entry": "dist/agents/register-asset.js",
+  "deterministic": true,
+  "cognitive": false,
+  "dependencies": ["agentos.core"],
+  "metrics": { "hoursSavedPerUse": 2, "reuseCount": 0 },
+  "createdAt": "2026-08-08T00:00:00.000Z",
+  "updatedAt": "2026-08-08T00:00:00.000Z",
+  "history": [
+    { "from": null, "to": "IDEA", "at": "2026-08-08T00:00:00.000Z", "by": "system", "reason": "created" }
+  ]
+}

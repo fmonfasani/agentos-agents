@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "id": "agentos.agents.scaffold-project",
+  "type": "agent",
+  "name": "scaffold-project",
+  "version": "0.1.0",
+  "status": "IDEA",
+  "description": "Crea un proyecto desde una plantilla determinística.",
+  "author": "AgentOS",
+  "entry": "dist/agents/scaffold-project.js",
+  "deterministic": true,
+  "cognitive": false,
+  "dependencies": ["agentos.templates.ts-lib", "agentos.templates.node-api", "agentos.templates.ts-cli", "agentos.templates.python-lib", "agentos.templates.docs"],
+  "metrics": { "hoursSavedPerUse": 4, "reuseCount": 0 },
+  "createdAt": "2026-08-08T00:00:00.000Z",
+  "updatedAt": "2026-08-08T00:00:00.000Z",
+  "history": [
+    { "from": null, "to": "IDEA", "at": "2026-08-08T00:00:00.000Z", "by": "system", "reason": "created" }
+  ]
+}
